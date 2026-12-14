@@ -1,5 +1,5 @@
 #include "mbus_datarecord.h"
-
+#include "esphome/core/alloc_helpers.h"
 #include <string>
 #include <cstdarg>
 #pragma hdrstop
